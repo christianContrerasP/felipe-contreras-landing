@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿Qué es el método Comunicación Vivencial®?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Es el método propio de Felipe H. Contreras C., desarrollado durante más de 30 años, en el que el auditorio vive el aprendizaje en vez de solo escucharlo, con dinámicas y casos reales que generan cambios medibles desde la primera semana." } },
+    { "@type": "Question", "name": "¿Felipe Contreras dicta conferencias fuera de Colombia?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí, está disponible para conferencias y capacitaciones en toda Latinoamérica." } },
+    { "@type": "Question", "name": "¿Cuáles son los temas de sus conferencias?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Experiencia emocional del cliente, servicio al cliente, trabajo en equipo, comunicación efectiva, cómo hablar en público, ventas, autoestima, relaciones humanas y resolución de conflictos." } },
+    { "@type": "Question", "name": "¿Cómo se contrata una conferencia o capacitación?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Escribiendo por WhatsApp al +57 312 786 4127 o al correo felipeconcon59@gmail.com, contando el tipo de evento para recibir una propuesta a la medida." } }
+  ]
+}

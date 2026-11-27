@@ -3,19 +3,19 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://TU-SITIO.netlify.app/#website",
-      "url": "https://TU-SITIO.netlify.app/",
+      "@id": "https://felipe-contreras-landing.vercel.app/#website",
+      "url": "https://felipe-contreras-landing.vercel.app/",
       "name": "Felipe H. Contreras C.",
       "inLanguage": "es-CO"
     },
     {
       "@type": "Person",
-      "@id": "https://TU-SITIO.netlify.app/#persona",
+      "@id": "https://felipe-contreras-landing.vercel.app/#persona",
       "name": "Felipe H. Contreras C.",
       "jobTitle": "Conferencista y consultor en experiencia del cliente",
       "description": "Conferencista internacional y creador del método Comunicación Vivencial®, con más de 30 años de trayectoria y más de 1.500 profesionales formados en Colombia.",
-      "url": "https://TU-SITIO.netlify.app/",
-      "image": "https://TU-SITIO.netlify.app/assets/img/hero.jpg",
+      "url": "https://felipe-contreras-landing.vercel.app/",
+      "image": "https://felipe-contreras-landing.vercel.app/assets/img/hero.jpg",
       "email": "mailto:felipeconcon59@gmail.com",
       "telephone": "+57-312-786-4127",
       "nationality": "Colombiana",
@@ -31,10 +31,10 @@
     },
     {
       "@type": "Service",
-      "@id": "https://TU-SITIO.netlify.app/#servicio",
+      "@id": "https://felipe-contreras-landing.vercel.app/#servicio",
       "name": "Conferencias y capacitaciones en experiencia del cliente",
       "serviceType": "Conferencias corporativas y capacitación empresarial",
-      "provider": { "@id": "https://TU-SITIO.netlify.app/#persona" },
+      "provider": { "@id": "https://felipe-contreras-landing.vercel.app/#persona" },
       "areaServed": { "@type": "Place", "name": "Latinoamérica" },
       "description": "Conferencias magistrales, capacitaciones personalizadas y talleres vivenciales sobre experiencia del cliente, servicio, comunicación y trabajo en equipo."
     }

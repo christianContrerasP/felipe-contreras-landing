@@ -21,4 +21,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://TU-SITIO.netlify.app/sitemap.xml
+Sitemap: https://felipe-contreras-landing.vercel.app/sitemap.xml
