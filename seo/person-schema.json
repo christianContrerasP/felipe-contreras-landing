@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://TU-SITIO.netlify.app/#website",
+      "url": "https://TU-SITIO.netlify.app/",
+      "name": "Felipe H. Contreras C.",
+      "inLanguage": "es-CO"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://TU-SITIO.netlify.app/#persona",
+      "name": "Felipe H. Contreras C.",
+      "jobTitle": "Conferencista y consultor en experiencia del cliente",
+      "description": "Conferencista internacional y creador del método Comunicación Vivencial®, con más de 30 años de trayectoria y más de 1.500 profesionales formados en Colombia.",
+      "url": "https://TU-SITIO.netlify.app/",
+      "image": "https://TU-SITIO.netlify.app/assets/img/hero.jpg",
+      "email": "mailto:felipeconcon59@gmail.com",
+      "telephone": "+57-312-786-4127",
+      "nationality": "Colombiana",
+      "knowsAbout": [
+        "Experiencia del cliente",
+        "Servicio al cliente",
+        "Comunicación efectiva",
+        "Trabajo en equipo",
+        "Cómo hablar en público",
+        "Ventas",
+        "Resolución de conflictos"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://TU-SITIO.netlify.app/#servicio",
+      "name": "Conferencias y capacitaciones en experiencia del cliente",
+      "serviceType": "Conferencias corporativas y capacitación empresarial",
+      "provider": { "@id": "https://TU-SITIO.netlify.app/#persona" },
+      "areaServed": { "@type": "Place", "name": "Latinoamérica" },
+      "description": "Conferencias magistrales, capacitaciones personalizadas y talleres vivenciales sobre experiencia del cliente, servicio, comunicación y trabajo en equipo."
+    }
+  ]
+}
